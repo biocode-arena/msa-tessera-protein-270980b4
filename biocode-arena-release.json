@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "270980b41e7e2d902f5865f3b95be73a8082e2f86a4089791f75481d6141d7bc",
+  "bench": "msa",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.177.3",
+    "context": "none",
+    "development_id": "20261211T183456603217_msa_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "cc1cc3b8307dcf77f3ff20cd5cac6b9f2532d9476a67a19ab12d83b7bde4366f",
+    "mode": "agent",
+    "model": "gpt-6.3-astra",
+    "prompt_sha256": "26ad48e0c667856d593af6775836123cd5e5c69d93afdf943f2f94fa13782e93",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "Tessera Protein"
+}
